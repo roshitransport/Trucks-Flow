@@ -82,5 +82,11 @@
   "sha256": "d3d76e2f5f03416ec165490e0bc973efcebf8a8d1fe95ace1940043435668ecc",
   "retrieved": "2026-10-24T10:01:15.646998Z",
   "rows": 1260
+ },
+ "2026-11": {
+  "url": "https://ihmcl.co.in/wp-content/uploads/2026/12/VC-wise-ETC-Data-Nov-2026.pdf",
+  "sha256": "53a1ea8688b13869278009b85e4f71a1fca38d25cf29ac1bb6f0532f3841bd64",
+  "retrieved": "2026-12-07T12:39:45.087702Z",
+  "rows": 1273
  }
 }
